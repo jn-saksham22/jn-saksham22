@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Saksham Jain
+Second-year B.Tech Data Science student at SKIT, Jaipur.
+**Looking for a Summer 2027 software development internship.**
 
-<!--
-**jn-saksham22/jn-saksham22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Projects
+- **[SmashDine](https://github.com/jn-saksham22/SmashDineproject.repo)**: QR restaurant ordering (React, FastAPI, MongoDB) · [Live](https://smashdine.vercel.app)
+- **[FinShield](https://fin-shield-elej.vercel.app)**: UPI fraud detection (Python, scikit-learn, FastAPI, React)
+- **[StockNest](https://github.com/jn-saksham22/Inventory_management_system)**: multi-user inventory system (PHP, MySQL, Chart.js)
+- **SkillVerse**: skill-gap analysis prototype, Smart India Hackathon 2026
 
-Here are some ideas to get you started:
+## Skills
+Java · Python · JavaScript · SQL · React · FastAPI · MongoDB · MySQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Problem solving
+300 LeetCode problems in Java · NPTEL DSA using Java (Elite, 80%)
+
+[LinkedIn](https://linkedin.com/in/saksham-jain-7445a3313) · jainsaksham0022@gmail.com
